@@ -1,4 +1,3 @@
-Welcome to the CodeAlpha_Unemployment_Analysis. wiki!
 # 📊 Unemployment Analysis in India (CodeAlpha Internship)
 
 ## 📖 Project Overview
